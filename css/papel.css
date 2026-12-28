@@ -1,0 +1,27 @@
+/* Papel recortado: camadas com sombra */
+:root{--branco:#fffaf1;--sup:#fff;--tinta:#143038;--suave:#46606a;--mata:#1f6f78;--h1:#143038;--btn:#ef7d5b;--btn2:#f6b94b;--btn-t:#10282d;--musgo:#1f6f78;--sel:#1f6f78;--sel-t:#fff;--folha:#cfe8dc;--ipe:#f6b94b;--luz:#ffd287;--linha:#cbd9d3;--escura:#1f6f78;--esc1:#dcefe9;--esc2:#eef8f4;--escl:#3f6068;--saida:#ef7d5b;--saida-t:#10282d;--trilho:#f6b94b;--passo:#f6b94b;--num:#143038;--rodape:#143038;--dour:#f9cdb0;--dour-t:#143038;--ceu:#1f6f78;--corpo:Nunito,"Segoe UI",sans-serif;--tit:Fredoka,"Trebuchet MS",sans-serif;--marca:var(--tit);--marca-p:600;--cb:var(--ipe);--cbt:#143038;--cbh:#ffd287;--raio:26px;--somb:0 14px 26px -8px #14303859,0 3px 6px #14303826}
+body{font-size:18px}
+h1,h2{font-weight:600;letter-spacing:-.01em}
+.capa h1{color:#fff4e0}
+h1{font-size:clamp(38px,4.9vw,68px)}
+h3{font-weight:600;font-size:21px}
+.capa-texto{color:#fff4e0}
+.capa-texto .botao,.saida,.temas a,.mensagem,.botao{box-shadow:var(--somb)}
+.volta{box-shadow:var(--somb),inset 0 12px 18px -6px #1430384d;background:#fff}
+.ponto{background:#ef7d5b;border-color:#fff;box-shadow:0 3px 8px #14303880}
+.saida h3{color:#10282d}
+.saida::before{box-shadow:0 8px 12px -4px #14303859}
+.escura,.clara,.dourada,.rodape{position:relative}
+.escura::before,.clara::before,.dourada::before,.rodape::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:34px;background:inherit;-webkit-mask:url("../img/papel/onda.svg") 0 100%/900px 34px repeat-x;mask:url("../img/papel/onda.svg") 0 100%/900px 34px repeat-x}
+.publicos img{display:block;width:100%;height:auto;aspect-ratio:36/24;object-fit:cover;object-position:50% 40%;border-radius:26px;margin-bottom:18px;box-shadow:0 16px 26px -8px #0a1f2499}
+.publicos div:nth-child(-n+2) img{aspect-ratio:36/19}
+.temas a{background:#fff;padding:28px;transition:transform .25s}
+.temas a:hover{transform:translateY(-5px) rotate(-.8deg)}
+.temas li:nth-child(6n+1) a,.temas li:nth-child(6n+5) a{background:#f6b94b}
+.temas li:nth-child(6n+3) a,.temas li:nth-child(6n+4) a{background:#f7a07c}
+.temas span{color:#143038}
+.temas b{font:600 23px/1.2 var(--tit)}
+.mensagem{background:#fff}
+.previa{background:#cfe8dc}
+.urgencia{padding-bottom:58px}
+.sobre img{box-shadow:var(--somb)}

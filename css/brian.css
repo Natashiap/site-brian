@@ -1,0 +1,40 @@
+/* Estilo Brian: escuro e dourado, como as artes do Instagram dele */
+:root{color-scheme:dark;--mata:#c9a671;--h1:#f5ecdd;--btn:#c9a671;--btn2:#e3c592;--btn-t:#14110e;--musgo:#c9a671;--sel:#c9a671;--sel-t:#14110e;--folha:#171412;--ipe:#c9a671;--luz:#dcbb86;--tinta:#ece4d8;--suave:#b9ae9f;--linha:#40372d;--branco:#0c0b0b;--sup:#141211;--escura:#131110;--esc1:#b9ae9f;--esc2:#d8cebf;--escl:#40372d;--saida:#1b1714;--saida-t:#ece4d8;--trilho:#6b553a;--passo:#40372d;--num:#14110e;--rodape:#070606;--dour:#131110;--dour-t:#ece4d8;--ceu:#0c0b0b;--corpo:Montserrat,"Segoe UI",sans-serif;--tit:"EB Garamond",Garamond,Georgia,serif;--marca:var(--tit);--marca-p:600;--raio:4px}
+body{font-size:16px}
+h1{font-weight:500;letter-spacing:-.01em;font-size:clamp(42px,5.4vw,76px);line-height:1.02}
+h2{font-weight:500;letter-spacing:-.01em;font-size:clamp(36px,4.8vw,60px)}
+h3{font-weight:600;font-size:23px}
+.botao,.flutua,.exemplos button,fieldset span{border-radius:4px}
+.exemplos button:hover{background:#221d18}
+.volta{border:26px solid transparent;border-image:url("../img/brian/corrente.png") 90/26px/0 round;border-radius:0;padding:30px 32px 26px}
+.ponto{display:none}
+.volta h3,.saida h3{color:var(--luz)}
+.volta p{font-size:16px}
+.volta .recomeca{border-top:1px solid var(--linha)}
+.saida{border:1px solid #6b553a}
+.saida::before{height:30px;margin-top:-15px;width:72px;background:url("../img/brian/quebrada.svg") center/72px 30px no-repeat}
+.saida p{font-size:19px}
+.publicos{display:block}
+.publicos div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:8px 40px;align-items:baseline;padding:24px 0;border-top:1px solid var(--linha)}
+.publicos div:last-child{border-bottom:1px solid var(--linha)}
+.publicos dt,.publicos div:nth-child(-n+2) dt{font:500 clamp(30px,3.6vw,44px)/1.1 var(--tit);letter-spacing:0;color:var(--luz)}
+.publicos dd,.publicos div:nth-child(-n+2) dd{margin:0;font-size:17px}
+.temas{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.temas a{position:relative;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;overflow:hidden;border:1px solid #4d402f;background:#0c0b0b}
+.temas img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) sepia(1) saturate(.8) brightness(.84) contrast(1.08);transition:transform .5s}
+.temas a:hover img{transform:scale(1.04)}
+.temas a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 42%,#0c0b0bf2 72%)}
+.temas b,.temas span{position:relative;z-index:1}
+.temas b{order:1;font:500 32px/1.05 var(--tit);color:var(--luz)}
+.temas span{order:2;color:#d8cebf;font-size:15px}
+.mensagem{border:1px solid var(--linha)}
+.previa{background:#241f1a;border-radius:4px}
+.sobre-hq{background:#131110 url("../img/brian/cerebro.svg") max(4vw,calc((100vw - 1240px)/2)) 50%/min(34vw,430px) no-repeat;direction:ltr}
+.sobre img[hidden]+div{display:block;margin-left:auto;width:58%}
+.sobre img[hidden]+div>h2+p{margin-top:18px}
+.sobre p,.sobre ul{font-size:17px}
+summary{font-size:17px}
+@media(max-width:1020px){.saida::before{left:40px;top:auto;bottom:100%;width:30px;height:56px;margin:0;background:url("../img/brian/quebrada-v.svg") center/30px 56px no-repeat}}
+@media(max-width:820px){.temas{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.sobre-hq{background-position:50% 40px;background-size:240px;padding-top:220px}.sobre img[hidden]+div{width:auto}}
+@media(max-width:640px){.publicos div{grid-template-columns:minmax(0,1fr)}.volta{padding:22px 18px}.temas a{padding:14px;aspect-ratio:auto;height:100%;min-height:264px}.temas a::after{background:linear-gradient(transparent 10%,#0c0b0bf5 58%)}.temas b{font-size:22px}.temas span{font-size:14.5px;line-height:1.35}.cena{height:min(96vw,50svh);margin-top:-70px;-webkit-mask:linear-gradient(transparent,#000 110px);mask:linear-gradient(transparent,#000 110px)}.capa-texto{position:relative}}
+@media(max-width:360px){.temas{grid-template-columns:minmax(0,1fr)}.temas a{min-height:230px}}

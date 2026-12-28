@@ -1,0 +1,29 @@
+/* Mangá: por cima da HQ, em preto, branco e vermelho */
+:root{--mata:#111;--musgo:#111;--folha:#f0f0f0;--ipe:#e2202b;--luz:#fff;--tinta:#111;--suave:#444;--linha:#999;--traco:#111;--legenda:#fff;--ambar:#e2202b;--titulo:"Dela Gothic One",Impact,sans-serif}
+h1{font-size:clamp(33px,4.1vw,58px);line-height:1.12;letter-spacing:-.01em;color:#111;-webkit-text-stroke:0}
+h2{font-size:clamp(28px,3.5vw,44px);line-height:1.2;letter-spacing:-.01em}
+h3{font-size:19px;letter-spacing:0;line-height:1.25}
+.capa{background:#fff}
+.cena .fala{display:none}
+.link{color:#111}
+.botao.claro,.flutua{color:#fff!important}
+.botao.claro:hover{background:#111}
+.arte img,.publicos img{filter:grayscale(1) contrast(1.7)}
+.temas img{filter:grayscale(1) contrast(1.6)}
+.quadro h3{font-size:16px;padding:7px 11px}
+.saida{color:#fff}.saida p{color:#fff}
+.saida h3{font-size:16px;background:#111;color:#fff}
+.recomeca::before{color:#e2202b!important}
+#atendimentos{background:#111 radial-gradient(circle,#2c2c2c 2px,transparent 2.4px) 0 0/11px 11px}
+.publicos img{border-color:#fff;border-width:6px;box-shadow:none;margin-bottom:20px}
+.publicos dt{font-size:25px;line-height:1.2;letter-spacing:0}
+.clara{background:#fff radial-gradient(circle,#e6e6e6 2.4px,transparent 2.8px) 0 0/12px 12px}
+.temas b{font-size:clamp(17px,2vw,25px);line-height:1.2;letter-spacing:0}
+.temas li:nth-child(odd) b{color:#fff}
+.passos li::before{font-size:19px;background:#e2202b;color:#fff}
+.mensagem>h3{font-size:24px}
+.sobre-hq{background:#e2202b repeating-conic-gradient(from 0deg at 80% 50%,#c91a24 0 3deg,transparent 3deg 9deg)}
+.fim h2{color:#fff}
+.continua{color:#111}
+@media(max-width:640px){.temas b{font-size:16px}}
+@media(max-width:360px){h1{font-size:28px}.temas{grid-template-columns:minmax(0,1fr)}}

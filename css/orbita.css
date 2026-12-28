@@ -1,0 +1,33 @@
+/* Órbita: pôster espacial retrô */
+:root{color-scheme:dark;--branco:#121936;--sup:#1c2650;--tinta:#fdeccb;--suave:#c2c9ea;--mata:#fdeccb;--h1:#fdeccb;--btn:#f2664b;--btn2:#ffc24b;--btn-t:#10142c;--sel:#2ba6a0;--sel-t:#0b1026;--musgo:#2ba6a0;--folha:#1c2650;--ipe:#ffc24b;--luz:#ffc24b;--linha:#3d4a86;--escura:#0b1026;--esc1:#c2c9ea;--esc2:#e3e6f7;--escl:#3d4a86;--saida:#ffc24b;--saida-t:#121936;--trilho:#8fa0d8;--passo:#3d4a86;--num:#121936;--rodape:#0b1026;--dour:#2ba6a0;--dour-t:#0b1026;--ceu:#121936;--corpo:Outfit,"Segoe UI",sans-serif;--tit:Righteous,"Trebuchet MS",sans-serif;--marca:var(--tit);--marca-p:400;--cb:var(--ipe);--cbt:#121936;--cbh:#ffe0a0;--raio:22px;--estrelas:url("../img/orbita/estrelas.svg") 0 0/900px 700px}
+h1,h2{font-weight:400;letter-spacing:0}
+h1{font-size:clamp(37px,4.7vw,66px);line-height:1.08}
+h3{font-weight:400;font-size:21px}
+#como-trabalho{background:var(--estrelas),#121936}
+.volta{border:3px dashed var(--trilho);border-radius:999px;padding:54px 104px 46px;background:#121936}
+.ponto{width:34px;height:34px;border:0;background:radial-gradient(circle at 50% 50%,#ffc24b 0 32%,#f2664b 34% 50%,transparent 52%);box-shadow:none;offset-path:inset(1px round 999px)}
+.volta .quadro::before{content:"";display:block;width:38px;height:38px;border-radius:50%;background:#f2664b;box-shadow:inset -9px -5px 0 #0003;margin-bottom:12px}
+.volta .quadro:nth-of-type(2)::before{background:#2ba6a0}
+.volta .quadro:nth-of-type(3)::before{background:#8fa0d8}
+.volta .recomeca{border-top-color:#3d4a86;text-align:center}
+.saida h3{color:#121936}
+.saida{border-radius:32px}
+.saida::before{background:none;border-top:4px dotted #ffc24b;height:0;margin:0}
+#atendimentos{background:var(--estrelas),#0b1026}
+.publicos{grid-template-columns:repeat(5,minmax(0,1fr));gap:30px}
+.publicos div,.publicos div:nth-child(-n+2){grid-column:auto;text-align:center}
+.publicos img{display:block;width:min(100%,170px);height:auto;aspect-ratio:1;margin:0 auto 14px;transition:transform .6s}
+.publicos div:hover img{transform:rotate(14deg)}
+.publicos dt,.publicos div:nth-child(-n+2) dt{font:400 25px/1.1 var(--tit);letter-spacing:0}
+.publicos dd,.publicos div:nth-child(-n+2) dd{font-size:16px;line-height:1.45;margin-inline:auto}
+.temas{grid-template-columns:repeat(3,minmax(0,300px));justify-content:space-between;gap:30px}
+.temas a{aspect-ratio:1;border-radius:50%;padding:0 34px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#121936;background:#f2664b;outline:3px dashed #121936;outline-offset:-15px}
+.temas li:nth-child(6n+2) a,.temas li:nth-child(6n+4) a{background:#ffc24b}
+.temas li:nth-child(6n+3) a,.temas li:nth-child(6n+5) a{background:#4fc1ba}
+.temas b{font:400 25px/1.08 var(--tit)}
+.temas span{color:#121936;font-size:16px;line-height:1.35}
+.sobre-hq{color:#0b1026}
+.previa{background:#121936}
+@media(max-width:1020px){.volta{border-radius:140px;padding:54px 70px 40px}.ponto{offset-path:inset(1px round 140px)}.saida::before{border-top:0;border-left:4px dotted #ffc24b;width:0;height:56px}.publicos{grid-template-columns:repeat(3,minmax(0,1fr))}.temas{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.temas a{padding:0 24px}.temas b{font-size:20px}.temas span{font-size:14px}}
+@media(max-width:820px){.temas{grid-template-columns:repeat(2,minmax(0,300px));justify-content:center}}
+@media(max-width:640px){.volta{border-radius:60px;padding:32px 30px}.ponto{offset-path:inset(1px round 60px)}.volta .recomeca{text-align:left}.publicos{grid-template-columns:minmax(0,1fr);gap:20px}.publicos div,.publicos div:nth-child(-n+2){display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 18px;text-align:left;align-items:center}.publicos dt{display:contents!important}.publicos img{width:96px;margin:0;grid-row:1}.publicos dt{font-size:25px}.publicos dd{grid-column:1/-1}.temas{gap:12px}.temas a{aspect-ratio:auto;height:100%;border-radius:26px;padding:26px 18px;outline-offset:-9px}}

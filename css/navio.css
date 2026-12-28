@@ -1,0 +1,42 @@
+/* Navio de Teseu: xilogravura e folhetos de cordel pendurados */
+:root{--branco:#fff4d6;--sup:#fffaf0;--tinta:#15110d;--suave:#493d31;--mata:#15110d;--h1:#15110d;--btn:#15110d;--btn2:#43372b;--btn-t:#f6c437;--musgo:#15110d;--sel:#15110d;--sel-t:#f6c437;--folha:#93c6d2;--ipe:#f6c437;--luz:#f6c437;--linha:#15110d;--escura:#f39a80;--esc-t:#15110d;--esc1:#15110d;--esc2:#15110d;--escl:#5c4f41;--saida:#ec6240;--saida-t:#15110d;--trilho:#15110d;--passo:#15110d;--rodape:#15110d;--dour:#b2cc77;--dour-t:#15110d;--ceu:#f6c437;--corpo:Bitter,Georgia,serif;--tit:"Alfa Slab One",Rockwell,Georgia,serif;--marca:var(--tit);--marca-p:400;--raio:0px;--qb:5px solid #15110d;--qr:0px;--vao:22px;--talho:grayscale(1) brightness(1.9) contrast(9)}
+h1,h2{font-weight:400;letter-spacing:0;line-height:1.14}
+h1{font-size:clamp(34px,4.2vw,60px)}
+h2{font-size:clamp(29px,3.8vw,47px)}
+h3{font-weight:400;font-size:20px}
+.topo{border-bottom:5px solid #15110d}
+.botao,.exemplos button,.flutua,fieldset span,.mensagem{border-radius:0}
+.exemplos button{border-width:3px}
+.tira{position:relative;padding-top:42px}
+.tira::before{content:"";position:absolute;left:calc(50% - 50vw);right:calc(50% - 50vw);top:10px;height:26px;background:url("../img/navio/corda.svg") 0 0/320px 26px repeat-x}
+.quadro{overflow:visible;background:#f6c437;transform:rotate(-.9deg)}
+.volta .quadro:nth-of-type(2){background:#93c6d2;transform:rotate(.7deg)}
+.volta .quadro:nth-of-type(3){background:#b2cc77;transform:rotate(-.5deg)}
+.saida{background:#ec6240;transform:rotate(.8deg)}
+.quadro::before{content:"";display:block;position:absolute;z-index:2;left:50%;top:-30px;bottom:auto;right:auto;width:15px;height:46px;margin:0 0 0 -8px;background:#fff4d6;border:4px solid #15110d}
+.arte img,.temas img,.publicos img{filter:var(--talho);mix-blend-mode:multiply}
+.quadro h3{font-size:18px;color:#15110d}
+.recomeca{margin-top:4px}.recomeca span{color:#15110d;font-weight:500}
+.arte .fala{border-width:4px;border-radius:0}
+#atendimentos,.clara,.sobre-hq,.rodape{border-top:5px solid #15110d}
+.publicos dt,.publicos div:nth-child(-n+2) dt{color:#15110d;font:400 27px/1.15 var(--tit);letter-spacing:0}
+.publicos img{display:block;width:100%;height:auto;aspect-ratio:36/22;object-fit:cover;border:7px solid #15110d;margin-bottom:16px}
+.publicos div:nth-child(-n+2) img{aspect-ratio:36/17}
+.temas{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.temas a{background:#f6c437;border:5px solid #15110d;padding:16px 16px 18px;text-align:center;display:flex;flex-direction:column;transition:transform .2s}
+.temas a:hover{transform:translateY(-6px) rotate(-1deg)}
+.temas li:nth-child(3n+2) a{background:#f39a80}.temas li:nth-child(3n) a{background:#fff4d6}
+.temas b{font:400 clamp(19px,2.1vw,26px)/1.15 var(--tit);padding-bottom:13px}
+.temas img{display:block;width:100%;height:auto;aspect-ratio:300/270;object-fit:cover;border:4px solid #15110d}
+.temas span{color:#15110d;padding-top:10px;margin:0}
+.passos li::before{border:4px solid #15110d;border-radius:0;font:400 19px/1 var(--tit)}
+.mensagem{background:#f6c437;border:5px solid #15110d}
+fieldset input:checked+span{color:#f6c437}
+.previa{border:4px solid #15110d;border-radius:0}
+.sobre img{border:6px solid #15110d}
+.urgencia{background:#fffaf0;border-top:5px solid #15110d}
+.rodape{color:#f3e8cc}.fim h2{color:#f6c437}
+@media(max-width:1020px){.quadro::before{display:none}.tira{padding-top:48px}}
+@media(max-width:820px){.temas{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:640px){.quadro,.volta .quadro:nth-of-type(n),.saida{transform:none}.temas a{padding:11px}.temas b{font-size:17px}.temas span{font-size:14px;line-height:1.35}}
+@media(max-width:360px){.temas{grid-template-columns:minmax(0,1fr)}}

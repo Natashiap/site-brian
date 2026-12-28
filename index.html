@@ -4,13 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Site do Brian Feitosa</title>
-<meta name="claude:search" content="Rascunho do site de Brian Feitosa, psicólogo em Umuarama, para ele ler e aprovar antes da publicação. Mostra como ele trabalha, quem atende, como começar e dúvidas comuns, com uma paisagem ilustrada na capa.">
 <meta name="robots" content="noindex">
 <meta name="description" content="Brian Feitosa, psicólogo clínico (CRP 08/41199) em Umuarama, PR. Psicoterapia presencial e online para adultos, casais, adolescentes, crianças e idosos, com base na Análise do Comportamento.">
 <meta name="theme-color" content="#1b2a3d">
 
 <meta property="og:url" content="https://natashiap.github.io/site-brian/">
-<meta property="og:image" content="https://natashiap.github.io/site-brian/compartilhar.png?v=2">
+<meta property="og:image" content="https://natashiap.github.io/site-brian/img/compartilhar.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
@@ -18,204 +17,15 @@
 <meta property="og:title" content="Brian Feitosa, psicólogo em Umuarama e online">
 <meta property="og:description" content="Entenda seus padrões e construa novas possibilidades. Psicoterapia presencial e online. CRP 08/41199.">
 
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiMxYjJhM2QiLz48Y2lyY2xlIGN4PSIyNyIgY3k9IjM3IiByPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiLz48cGF0aCBkPSJNMzcgMjdDNDIgMjIgNDcgMTggNTMgMTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YjI3YSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4K" type="image/svg+xml">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Figtree:wght@400;500;600;700&display=swap">
-<style>
-:root{
-  color-scheme:light;
-  --mata:#1b2a3d; --musgo:#55613a; --folha:#e9eadf; --ipe:#c9b27a; --luz:#e6d6a4;
-  --tinta:#18222e; --suave:#4a5563; --linha:#cdd0c2; --branco:#fff;
-  --raio:18px;
-}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--branco);color:var(--tinta);font:400 17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-img{max-width:100%}
-h1,h2,h3{line-height:1.12;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4.2vw,46px);font-weight:700;letter-spacing:-.02em}
-h3{font-size:19px;font-weight:700;line-height:1.3}
-p{margin:0;text-wrap:pretty}
-a{color:inherit;text-underline-offset:.2em}
-:focus-visible{outline:3px solid var(--ipe);outline-offset:3px;border-radius:6px}
-.pular{position:absolute;left:-999px;top:0;background:#fff;padding:12px 18px;z-index:20}
-.pular:focus{left:12px;top:12px}
-.nome{font-family:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;font-weight:600;font-size:24px;line-height:1.1;display:block}
-
-.botao{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:999px;background:var(--mata);color:#fff;font-weight:600;text-decoration:none;transition:background .2s}
-.botao:hover{background:#2c4260}
-.botao.claro{background:var(--ipe);color:var(--mata)}
-.botao.claro:hover{background:var(--luz)}
-
-/* topo */
-.topo{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:28px;padding:12px max(5vw,16px,calc((100vw - 1240px)/2));background:#fff;border-bottom:1px solid var(--linha)}
-.marca{text-decoration:none;margin-right:auto;white-space:nowrap}
-.crp{font-size:14px;color:var(--suave);display:block}
-.topo nav{display:flex;gap:26px}
-.topo nav a{text-decoration:none;font-weight:500;padding:10px 0;white-space:nowrap}
-.topo nav a:hover{text-decoration:underline}
-.topo .botao{min-height:46px;padding:10px 20px;white-space:nowrap}
-
-/* capa */
-.capa{position:relative;min-height:min(780px,calc(100svh - 74px));background:#cbd8e4;overflow:hidden}
-.capa>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:82% 100%}
-.capa-texto{position:relative;max-width:660px;margin-left:max(5vw,16px,calc((100vw - 1240px)/2));padding-top:clamp(36px,7vh,84px);margin-right:16px}
-h1{font-size:clamp(36px,5vw,62px);font-weight:700;letter-spacing:-.028em;line-height:1.04;color:var(--mata)}
-.capa-texto p{font-size:clamp(18px,1.5vw,20px);margin-top:20px;max-width:31em}
-.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin-top:28px}
-.link{font-weight:600;padding:12px 0}
-
-/* faixas */
-.faixa{padding:clamp(56px,8vw,112px) max(5vw,16px,calc((100vw - 1240px)/2))}
-.intro{max-width:44em;margin-bottom:clamp(28px,4vw,48px)}
-.intro p,.duas>div>p{margin-top:16px;color:var(--suave);font-size:18px;max-width:38em}
-.escura{background:var(--mata);color:#fff}
-.escura .intro p{color:#d3dbe4}
-.clara{background:var(--folha)}
-.dourada{background:var(--ipe);color:#18222e}
-.nota{font-size:15px;color:var(--suave)}
-
-/* ciclo */
-.exemplos{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
-.exemplos button{font:inherit;font-weight:600;min-height:46px;padding:9px 20px;border-radius:999px;border:2px solid var(--musgo);background:#fff;color:var(--mata);cursor:pointer}
-.exemplos button:hover{background:var(--folha)}
-.exemplos button[aria-pressed=true]{background:var(--musgo);color:#fff}
-.ciclo{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);align-items:stretch}
-.volta{position:relative;border:12px solid #d3c69c;border-radius:64px;padding:44px 44px 34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px;align-content:center}
-.volta p{margin-top:8px;font-size:18px}
-.volta .recomeca{grid-column:1/-1;margin:0;padding-top:20px;border-top:2px dashed #d3c69c;color:var(--suave)}
-.ponto{display:none}
-@supports (offset-path:inset(0 round 10px)){
-  .ponto{display:block;position:absolute;inset:auto;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--mata);border:4px solid #fff;box-shadow:0 0 0 2px var(--mata);offset-path:inset(6px round 58px);offset-rotate:0deg;animation:volta 14s linear infinite}
-}
-@keyframes volta{to{offset-distance:100%}}
-.saida{position:relative;margin-left:72px;background:var(--mata);color:#fff;border-radius:var(--raio);padding:36px 32px;display:flex;flex-direction:column;justify-content:center}
-.saida::before{content:"";position:absolute;right:100%;top:50%;width:72px;height:12px;margin-top:-6px;background:#d3c69c}
-.saida h3{color:var(--luz)}
-.saida p{margin-top:10px;font-size:20px;line-height:1.45}
-.ciclo+.nota{margin-top:20px}
-
-/* publicos */
-.publicos{margin:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:44px 48px}
-.publicos div{grid-column:span 2}
-.publicos div:nth-child(-n+2){grid-column:span 3}
-.publicos dt{font-size:24px;font-weight:700;color:var(--luz);line-height:1.2}
-.publicos div:nth-child(-n+2) dt{font-size:clamp(30px,3.6vw,42px);letter-spacing:-.02em}
-.publicos dd{margin:10px 0 0;color:#e6ebf0;max-width:32em}
-.publicos div:nth-child(-n+2) dd{font-size:19px}
-
-/* temas */
-.temas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px}
-.temas a{display:block;height:100%;background:#fff;border-radius:var(--raio);padding:24px 26px;text-decoration:none}
-.temas a:hover b{text-decoration:underline}
-.temas b{display:block;font-size:21px;line-height:1.25}
-.temas span{display:block;margin-top:6px;color:var(--suave)}
-
-/* comecar */
-.duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:start}
-.passos{list-style:none;margin:34px 0 0;padding:0;counter-reset:p}
-.passos li{counter-increment:p;position:relative;padding:0 0 34px 66px}
-.passos li::before{content:counter(p);position:absolute;left:0;top:-6px;width:44px;height:44px;border-radius:50%;background:var(--ipe);color:var(--mata);font-weight:700;font-size:19px;display:grid;place-items:center;z-index:1}
-.passos li:not(:last-child)::after{content:"";position:absolute;left:19px;top:20px;bottom:-4px;width:6px;background:#e4dcbf}
-.passos p{margin-top:6px;color:var(--suave)}
-.mensagem{background:var(--folha);border-radius:26px;padding:clamp(22px,3vw,38px)}
-.mensagem>h3{font-size:24px}
-fieldset{border:0;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-legend{font-weight:600;padding:0;margin-bottom:8px}
-fieldset label{position:relative;cursor:pointer}
-fieldset input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;font-size:16px}
-fieldset span{display:flex;align-items:center;min-height:44px;padding:8px 17px;border-radius:999px;background:#fff;border:2px solid var(--linha);font-weight:500}
-fieldset input:hover+span{border-color:var(--musgo)}
-fieldset input:checked+span{background:var(--musgo);border-color:var(--musgo);color:#fff}
-fieldset input:focus-visible+span{outline:3px solid var(--ipe);outline-offset:2px}
-.previa{margin:26px 0 18px;background:#fff;border-radius:18px 18px 18px 4px;padding:16px 20px}
-.mensagem .botao{width:100%}
-.mensagem .nota{margin-top:14px}
-
-/* sobre */
-.sobre{display:flex;gap:clamp(32px,6vw,80px);align-items:center}
-.sobre img{flex:0 0 min(38%,420px);aspect-ratio:4/5;object-fit:cover;border-radius:var(--raio)}
-.sobre>div{max-width:50em}
-.sobre img[hidden]+div{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:clamp(32px,6vw,88px)}
-.sobre img[hidden]+div>*{grid-column:2}
-.sobre img[hidden]+div>h2{grid-column:1;grid-row:1/span 4}
-.sobre img[hidden]+div>h2+p{margin-top:0}
-.sobre p,.sobre ul{margin:18px 0 0;font-size:19px}
-.sobre ul{padding-left:1.2em}
-.registro{display:flex;flex-wrap:wrap;gap:4px 18px}
-
-/* duvidas */
-.faq{border-top:2px solid var(--mata)}
-details{border-bottom:1px solid var(--linha)}
-summary{list-style:none;cursor:pointer;font-weight:600;font-size:19px;line-height:1.35;padding:20px 44px 20px 0;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::before,summary::after{content:"";position:absolute;right:8px;top:50%;width:18px;height:3px;margin-top:-1px;background:var(--musgo);border-radius:2px}
-summary::after{transform:rotate(90deg);transition:transform .2s}
-details[open] summary::after{transform:none}
-details p{padding:0 44px 22px 0;color:var(--suave)}
-
-.urgencia{background:var(--folha);padding:22px max(5vw,16px,calc((100vw - 1240px)/2))}
-.urgencia a{font-weight:700}
-
-/* rodape */
-.rodape{background:var(--mata);color:#e6ebf0;padding:clamp(52px,7vw,92px) max(5vw,16px,calc((100vw - 1240px)/2)) 40px}
-.fim{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px;padding-bottom:44px;border-bottom:1px solid #40546c}
-.fim h2{color:#fff}
-.dados{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px;padding-top:34px;font-size:16px}
-.dados a{display:inline-block;padding:4px 0}
-.dados p+p{margin-top:10px}
-.flutua{display:none}
-
-/* texto corrido (privacidade) */
-.texto{max-width:44em;padding:clamp(40px,6vw,80px) max(5vw,16px);margin:0 auto}
-.texto h1{font-size:clamp(32px,4.4vw,48px)}
-.texto h2{font-size:24px;margin-top:36px;letter-spacing:-.01em}
-.texto p{margin-top:14px}
-
-@media(max-width:1020px){
-  .topo nav{display:none}
-  .ciclo{grid-template-columns:minmax(0,1fr)}
-  .saida{margin:56px 0 0}
-  .saida::before{right:auto;left:64px;top:auto;bottom:100%;width:12px;height:56px;margin:0}
-}
-@media(max-width:820px){
-  .duas{grid-template-columns:minmax(0,1fr)}
-  .publicos{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px 28px}
-  .publicos div,.publicos div:nth-child(-n+2){grid-column:span 1}
-  .publicos div:nth-child(1){grid-column:1/-1}
-  .sobre{flex-direction:column;align-items:flex-start}
-  .sobre img[hidden]+div{display:block}
-  .sobre img[hidden]+div>h2+p{margin-top:18px}
-  .sobre img{flex:none;width:min(100%,360px)}
-}
-@media(max-width:640px){
-  .topo .botao{display:none}
-  .capa{min-height:0;display:flex;flex-direction:column}
-  .capa>img{position:static;order:2;height:min(92vw,48svh);object-position:80% 100%;margin-top:-34px}
-  .capa-texto{z-index:1;padding-top:32px}
-  .acoes{margin-top:22px}
-  .volta{grid-template-columns:minmax(0,1fr);border-radius:44px;padding:30px 26px 26px;gap:22px}
-  .publicos{grid-template-columns:minmax(0,1fr)}
-  .publicos div:nth-child(1){grid-column:auto}
-  .flutua{display:flex;position:fixed;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9;min-height:54px;align-items:center;justify-content:center;border-radius:999px;background:var(--mata);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 0 0 3px #fff;transition:transform .25s,visibility .25s}
-  .flutua.some{transform:translateY(140%);visibility:hidden}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-}
-
-.rascunho{background:#e6d6a4;color:#1b2a3d;padding:10px max(5vw,16px);font-size:15px;line-height:1.4}
-.politica{padding:8px max(5vw,16px,calc((100vw - 1240px)/2)) 28px}
-.politica h2{font-size:20px;margin-top:22px;letter-spacing:0}.politica p{margin-top:8px;max-width:44em}
-</style>
+<script src="modelos.js"></script>
+<noscript><link rel="stylesheet" href="css/azul.css"></noscript>
 
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-
-<div class="rascunho"><b>Rascunho para aprovação do Brian.</b> Este site ainda não foi publicado. Foto, nome completo, endereço e formação entram depois.</div>
 
 <header class="topo">
   <a class="marca" href="#inicio">
@@ -234,12 +44,19 @@ details p{padding:0 44px 22px 0;color:var(--suave)}
 <main id="conteudo">
 
 <section class="capa" id="inicio">
-  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDQwIDkwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNYXggc2xpY2UiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJjZXUiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjY2JkOGU0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjQiIHN0b3AtY29sb3I9IiNkZmU1ZTIiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuNjQiIHN0b3AtY29sb3I9IiNlOGQzYTAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9Imx1eiIgY3g9IjExMzAiIGN5PSI0NzAiIHI9IjM2MCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmZiZTYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuMyIgc3RvcC1jb2xvcj0iI2ZmZjBiZCIgc3RvcC1vcGFjaXR5PSIuNzUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmMGJkIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgIDwvcmFkaWFsR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImgxIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYmNjNGE2Ii8+PHN0b3Agb2Zmc2V0PSIuNCIgc3RvcC1jb2xvcj0iIzliYTc4NiIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImgyIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjOTE5ZDc2Ii8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzc1ODM1ZCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImgzIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNjk3NjRmIi8+PHN0b3Agb2Zmc2V0PSIuNiIgc3RvcC1jb2xvcj0iIzRlNWMzZiIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Img0IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNDY1NDNhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWMyOTM4Ii8+PC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CgogIDxyZWN0IHdpZHRoPSIxNDQwIiBoZWlnaHQ9IjkwMCIgZmlsbD0idXJsKCNjZXUpIi8+CiAgPHJlY3Qgd2lkdGg9IjE0NDAiIGhlaWdodD0iOTAwIiBmaWxsPSJ1cmwoI2x1eikiLz4KICA8Y2lyY2xlIGN4PSIxMTMwIiBjeT0iNDcwIiByPSI2MiIgZmlsbD0iI2ZmZmRmMCIvPgoKICA8IS0tIG51dmVucyBmaW5hcyAtLT4KICA8ZyBmaWxsPSIjZmZmYWYwIiBvcGFjaXR5PSIuNzUiPgogICAgPHBhdGggZD0iTTcwMCAyNTBjNjAtMTQgMTIwLTEyIDE3MC00IDQ0LTEwIDk2LTggMTMwIDQtNjAgMTAtMjQwIDEyLTMwMCAweiIvPgogICAgPHBhdGggZD0iTTEwMTAgMzMwYzQwLTkgOTAtOSAxMzAgMCAzMC01IDYwLTQgODQgMi01MCA4LTE3MCA4LTIxNC0yeiIvPgogICAgPHBhdGggZD0iTTYxMCAzOTJjMzQtOCA4MC04IDExMiAwLTI4IDYtODQgNi0xMTIgMHoiLz4KICA8L2c+CiAgPCEtLSBwYXNzYXJvcyAtLT4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiM0NzU5NmQiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik04NjggMzM4cTktMTAgMTcgMCA4LTEwIDE3IDAiLz48cGF0aCBkPSJNOTE4IDMxMnE3LTggMTMgMCA2LTggMTMgMCIvPjxwYXRoIGQ9Ik04MzggMzAwcTYtNyAxMSAwIDUtNyAxMSAwIi8+CiAgPC9nPgoKICA8IS0tIG1vcnJvcyAtLT4KICA8cGF0aCBkPSJNMCA1NjZDMTgwIDUxNiAzMzAgNTQ4IDUyMCA1MzFTODYwIDQ1OSAxMDQwIDQ5MiAxMzIwIDQ0MCAxNDQwIDQ3MFY5MDBIMHoiIGZpbGw9InVybCgjaDEpIi8+CiAgPHBhdGggZD0iTTExMzEgNDk0Yy02IDE4IDMyIDM0IDIwIDU3IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmVlYzQiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTAgNjI2QzIwMCA1NzYgMzgwIDYxNiA2MDAgNTk0Uzk4MCA1MjAgMTE4MCA1NTAgMTM4MCA1NDAgMTQ0MCA1MzBWOTAwSDB6IiBmaWxsPSJ1cmwoI2gyKSIvPgogIDwhLS0gbWF0YSBkaXN0YW50ZSAtLT4KICA8ZyBmaWxsPSIjNjY3NTRmIj4KICAgIDxwYXRoIGQ9Ik0xMjAgNjA2cTgtMjQgMjYtMjAgMTAtMjAgMzAtMTAgMTYtMTQgMzAgMiAyMi02IDI2IDE2IDE0IDAgMTQgMTJ6Ii8+CiAgICA8cGF0aCBkPSJNNzQyIDU4NHE2LTE4IDIwLTE0IDEwLTE2IDI2LTYgMTYtMTAgMjQgNiAxNi0yIDE4IDEyeiIvPgogIDwvZz4KICA8cGF0aCBkPSJNMTE1MiA1NTBjLTEyIDEyIDEwIDIwIDMwIDI4IDI0IDEwIDQ0IDIwIDMwIDM0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWU3YjMiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTAgNjk4QzI0MCA2NDYgNDYwIDY5NCA3MDAgNjU0UzExMjAgNTg0IDE0NDAgNjQwVjkwMEgweiIgZmlsbD0idXJsKCNoMykiLz4KICA8cGF0aCBkPSJNMCA2OThDMjQwIDY0NiA0NjAgNjk0IDcwMCA2NTRTMTEyMCA1ODQgMTQ0MCA2NDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk4YTM3OCIgc3Ryb2tlLXdpZHRoPSIzIiBvcGFjaXR5PSIuNyIvPgogIDxwYXRoIGQ9Ik0xMjEyIDYxMWMtMzAgMTQtMjggMzIgMTQgNDYgNDYgMTYgOTIgMzQgNzAgNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y3ZTBhMyIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CgogIDwhLS0gaXBlIHBlcXVlbm8sIG1vcnJvIDMgLS0+CiAgPGc+CiAgICA8cGF0aCBkPSJNNTU2IDY4NHEyLTMwLTItNTRsOC0ycTAgMjggNCA1NnoiIGZpbGw9IiM0YzNiMmEiLz4KICAgIDxlbGxpcHNlIGN4PSI1NjAiIGN5PSI2ODgiIHJ4PSI0MiIgcnk9IjYiIGZpbGw9IiMzZjRjMzMiIG9wYWNpdHk9Ii42Ii8+CiAgICA8cGF0aCBkPSJNNTEyIDYyNHEtNi0yNCAxOC0zMCA2LTI0IDMyLTIwIDI4LTYgMzQgMjAgMjIgNiAxNCAyOC04IDE2LTMwIDEwLTE0IDEyLTMyIDItMjggMTAtMzYtMTB6IiBmaWxsPSIjYzQ5OTRhIi8+CiAgICA8cGF0aCBkPSJNNTYwIDU3NnEyNi02IDM0IDE4IDIyIDYgMTQgMjgtNiAxMi0yNCA4IDgtMjAtNi0yOCAwLTE4LTE4LTI2eiIgZmlsbD0iI2RmYzA3YyIvPgogIDwvZz4KCiAgPCEtLSBwcmltZWlybyBwbGFubyAtLT4KICA8cGF0aCBkPSJNMCA4MDRDMjAwIDc0NCA0MjAgNzc4IDY0MCA3NDJTMTA4MCA2OTIgMTQ0MCA3MzRWOTAwSDB6IiBmaWxsPSJ1cmwoI2g0KSIvPgogIDxwYXRoIGQ9Ik0wIDgwNEMyMDAgNzQ0IDQyMCA3NzggNjQwIDc0MlMxMDgwIDY5MiAxNDQwIDczNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc4MzRmIiBzdHJva2Utd2lkdGg9IjQiIG9wYWNpdHk9Ii43Ii8+CgogIDwhLS0gdHJpbGhhOiBvIGNpcmN1bG8gZSBhIHNhaWRhIC0tPgogIDxlbGxpcHNlIGN4PSI5MzAiIGN5PSI4MDYiIHJ4PSIyMjYiIHJ5PSI0OCIgZmlsbD0iIzU3NjUzZiIgb3BhY2l0eT0iLjU1Ii8+CiAgPGVsbGlwc2UgY3g9IjkzMCIgY3k9IjgxMSIgcng9IjIyNiIgcnk9IjQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNDFlMmEiIHN0cm9rZS13aWR0aD0iMjQiIG9wYWNpdHk9Ii40NSIvPgogIDxwYXRoIGQ9Ik0xMTEyIDc3N2M3MC0xNiAxNTgtMjQgMTg2LTU4IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNDFlMmEiIHN0cm9rZS13aWR0aD0iMTgiIG9wYWNpdHk9Ii4zNSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCA1KSIvPgogIDxlbGxpcHNlIGN4PSI5MzAiIGN5PSI4MDYiIHJ4PSIyMjYiIHJ5PSI0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZWZkOWEwIiBzdHJva2Utd2lkdGg9IjIzIi8+CiAgPHBhdGggZD0iTTExMTIgNzc3YzcwLTE2IDE1OC0yNCAxODYtNTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZiZTliOCIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGVsbGlwc2UgY3g9IjkzMCIgY3k9IjgwNiIgcng9IjIyNiIgcnk9IjQ4IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWFiNjkiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWRhc2hhcnJheT0iOSAxNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CgogIDwhLS0gcGVzc29hIG5hIGJpZnVyY2FjYW8gLS0+CiAgPGc+CiAgICA8cGF0aCBkPSJNMTEyMCA3ODBsMTIgMC0yMCA2NnEtMTQgNi0yMi0yeiIgZmlsbD0iIzE0MWUyYSIgb3BhY2l0eT0iLjQ1Ii8+CiAgICA8cGF0aCBkPSJNMTExOCA3NTBsLTQgMzFoN2w1LTIyIDUgMjJoN2wtMy0zMnoiIGZpbGw9IiMyMjM1MmMiLz4KICAgIDxwYXRoIGQ9Ik0xMTE0IDcyNnExMi05IDI0IDBsMiAyN2gtMjd6IiBmaWxsPSIjZmZmN2UyIi8+CiAgICA8cGF0aCBkPSJNMTEyNiA3MjJxOCAwIDEyIDRsMiAyN2gtMTB6IiBmaWxsPSIjZmZlM2EwIi8+CiAgICA8cmVjdCB4PSIxMTE1IiB5PSI3MjYiIHdpZHRoPSIxNyIgaGVpZ2h0PSIyMiIgcng9IjYiIGZpbGw9IiMyYzQyNjAiLz4KICAgIDxyZWN0IHg9IjExMTgiIHk9IjczNiIgd2lkdGg9IjExIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjMWIyYTNkIi8+CiAgICA8Y2lyY2xlIGN4PSIxMTI3IiBjeT0iNzEyIiByPSI5LjUiIGZpbGw9IiM4YTVhM2EiLz4KICAgIDxwYXRoIGQ9Ik0xMTE3IDcxMXEwLTEyIDExLTEyIDkgMCA5IDktOC0zLTEyIDEtMSA2LTYgNnoiIGZpbGw9IiMyYTFjMTQiLz4KICA8L2c+CgogIDwhLS0gaXBlIGdyYW5kZSBhIGRpcmVpdGEgLS0+CiAgPGc+CiAgICA8ZWxsaXBzZSBjeD0iMTM3NiIgY3k9IjgwNiIgcng9IjEyMCIgcnk9IjE2IiBmaWxsPSIjMTQxZTJhIiBvcGFjaXR5PSIuNDUiLz4KICAgIDxwYXRoIGQ9Ik0xMzYyIDgwNnExMi05MCAyLTE3MC0yMi0zNC01MC01NGw2LThxMzIgMTYgNTIgNDIgMi00MCAwLTcwaDEycTAgNDAgMiA3NCAxOC0zMCA0OC00Nmw1IDhxLTMwIDI0LTQ2IDYwLTggODAgNiAxNjR6IiBmaWxsPSIjNGEzNjI1Ii8+CiAgICA8cGF0aCBkPSJNMTM4NCA4MDZxLTEwLTkwLTQtMTYwIDQtMTIgNy0yNiAyIDE0LTEgMjYtNiA4MCA4IDE2MHoiIGZpbGw9IiM3YTVhMzgiLz4KICAgIDxwYXRoIGQ9Ik0xMjM4IDU2MHEtMjAtNDYgMjYtNjItMi00OCA0Ni01NCAyNC00NCA3Mi0yNCA0NC0yMiA3OCAxNFY2NDBxLTMyIDEyLTUyLTEwLTMwIDIyLTYwLTItMzIgMjItNjAtOC00NCA0LTUwLTYweiIgZmlsbD0iI2IyOGEzZiIvPgogICAgPHBhdGggZD0iTTEyNTIgNTQ4cS0xMC0zOCAzMC00NiAwLTQyIDQyLTQ0IDI0LTM2IDY0LTE2IDMyLTE0IDUyIDZ2OTZxLTIyIDE0LTQ0LTQtMjIgMjItNTAgMi0yNCAxOC00Ni02LTQwIDE0LTQ4IDEyeiIgZmlsbD0iI2NkYTc1YSIvPgogICAgPHBhdGggZD0iTTEyNzAgNTIwcTQtMjIgMjgtMjAgMi0zMiAzNC0zMCAyMC0yNCA0OC0xMC0zMiA4LTM0IDMwLTI2LTItMzIgMjItMjYtNi00NCA4eiIgZmlsbD0iI2U2Y2M5MCIvPgogICAgPHBhdGggZD0iTTEzNDAgNTYwcTEwLTIyIDM0LTE0IDIwLTE2IDQwIDAtMjQgMC0zMiAxNC0yMi04LTQyIDB6IiBmaWxsPSIjZTZjYzkwIi8+CiAgICA8ZyBmaWxsPSIjY2RhNzVhIj48ZWxsaXBzZSBjeD0iMTI5NiIgY3k9Ijc5OCIgcng9IjciIHJ5PSIzIi8+PGVsbGlwc2UgY3g9IjEzMjIiIGN5PSI4MTIiIHJ4PSI4IiByeT0iMyIvPjxlbGxpcHNlIGN4PSIxMzUwIiBjeT0iODAwIiByeD0iNiIgcnk9IjMiLz48ZWxsaXBzZSBjeD0iMTQwMCIgY3k9IjgxNiIgcng9IjgiIHJ5PSIzIi8+PGVsbGlwc2UgY3g9IjE0MjYiIGN5PSI4MDAiIHJ4PSI2IiByeT0iMyIvPjxlbGxpcHNlIGN4PSIxMjcwIiBjeT0iODE2IiByeD0iNiIgcnk9IjIuNSIvPjxlbGxpcHNlIGN4PSIxMzc2IiBjeT0iODI4IiByeD0iNyIgcnk9IjMiLz48ZWxsaXBzZSBjeD0iMTI1NCIgY3k9Ijc3MiIgcng9IjUiIHJ5PSIyIi8+PC9nPgogIDwvZz4KCiAgPCEtLSBjYXBpbSAtLT4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiM4MThjNWEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0xNzAgODQycS00LTIwLTE0LTI4TTE3MiA4NDJxMC0yNCA0LTM2TTE3NCA4NDJxNi0xOCAxNi0yNCIvPgogICAgPHBhdGggZD0iTTQ3MCA4MjJxLTQtMTYtMTItMjRNNDcyIDgyMnEwLTIwIDQtMzBNNDc0IDgyMnE2LTE0IDE0LTE4Ii8+CiAgICA8cGF0aCBkPSJNNjQwIDg3MnEtNC0yMC0xNC0yOE02NDIgODcycTAtMjQgNC0zNk02NDQgODcycTYtMTggMTYtMjQiLz4KICAgIDxwYXRoIGQ9Ik0xMjA2IDg3MnEtNC0xNi0xMi0yNE0xMjA4IDg3MnEwLTIwIDQtMzBNMTIxMCA4NzJxNi0xNCAxNC0xOCIvPgogIDwvZz4KPC9zdmc+Cg==" alt="" width="1440" height="900" fetchpriority="high">
+  <div class="cena" aria-hidden="true">
+    <picture>
+      <source media="(max-width:640px)" data-img="capa-cel" data-grupo="cel">
+      <img src="img/azul/capa.svg" data-img="capa" data-grupo="capa" alt="" width="1440" height="900" fetchpriority="high">
+    </picture>
+    <p class="fala f1">De novo por aqui…</p>
+    <p class="fala f2">E se eu for por ali?</p>
+  </div>
   <div class="capa-texto">
     <h1>Entenda seus padrões e construa novas possibilidades</h1>
     <p>Sou Brian Feitosa, psicólogo clínico em Umuarama. Atendo presencialmente e online, com base na Análise do Comportamento.</p>
     <div class="acoes">
-      <a class="botao" data-whats href="https://wa.me/5544991171968">Chamar no WhatsApp</a>
+      <a class="botao claro" data-whats href="https://wa.me/5544991171968">Chamar no WhatsApp</a>
       <a class="link" href="#comecar">Ver como começar</a>
     </div>
   </div>
@@ -257,18 +74,32 @@ details p{padding:0 44px 22px 0;color:var(--suave)}
     <button type="button" aria-pressed="false" data-ex="2">Comparar-se nas redes</button>
   </div>
 
-  <div class="ciclo" aria-live="polite">
-    <div class="volta">
-      <i class="ponto" aria-hidden="true"></i>
-      <div><h3>O que acontece</h3><p id="ex-antes">Preciso entregar um trabalho difícil.</p></div>
-      <div><h3>O que eu faço</h3><p id="ex-faco">Pego o celular e deixo para depois.</p></div>
-      <div><h3>O que vem em seguida</h3><p id="ex-depois">Sinto alívio na hora. À noite, a cobrança volta maior.</p></div>
-      <p class="recomeca">Amanhã, a mesma tarefa parece ainda mais difícil.</p>
+  <div class="tira" data-tira="0">
+    <div class="volta"><i class="ponto" aria-hidden="true"></i>
+    <div class="quadro"><div class="arte"><img data-img="tarefa-1" data-grupo="tira" alt="" width="480" height="400"></div><h3>O que acontece</h3><p>Preciso entregar um trabalho difícil.</p></div>
+    <div class="quadro"><div class="arte"><img data-img="tarefa-2" data-grupo="tira" alt="" width="480" height="400"><span class="fala b-tarefa">Só cinco minutinhos…</span></div><h3>O que eu faço</h3><p>Pego o celular e deixo para depois.</p></div>
+    <div class="quadro"><div class="arte"><img data-img="tarefa-3" data-grupo="tira" alt="" width="480" height="400"></div><h3>O que vem em seguida</h3><p>Sinto alívio na hora. À noite, a cobrança volta maior.</p></div>
+    <p class="recomeca"><span>Amanhã, a mesma tarefa parece ainda mais difícil.</span></p>
     </div>
-    <div class="saida">
-      <h3>A pergunta que a terapia abre</h3>
-      <p id="ex-pergunta">O que torna essa tarefa tão difícil de começar? Qual seria um primeiro passo possível?</p>
+    <div class="quadro saida"><div class="arte"><img data-img="porta" data-grupo="tira" alt="" width="480" height="400"></div><h3>A pergunta que a terapia abre</h3><p>O que torna essa tarefa tão difícil de começar? Qual seria um primeiro passo possível?</p></div>
+  </div>
+  <div class="tira" data-tira="1" hidden>
+    <div class="volta"><i class="ponto" aria-hidden="true"></i>
+    <div class="quadro"><div class="arte"><img data-img="conversa-1" data-grupo="tira" alt="" width="480" height="400"></div><h3>O que acontece</h3><p>Algo me incomodou no relacionamento.</p></div>
+    <div class="quadro"><div class="arte"><img data-img="conversa-2" data-grupo="tira" alt="" width="480" height="400"><span class="fala b-conversa">Tá tudo bem.</span></div><h3>O que eu faço</h3><p>Digo que está tudo bem e me calo.</p></div>
+    <div class="quadro"><div class="arte"><img data-img="conversa-3" data-grupo="tira" alt="" width="480" height="400"></div><h3>O que vem em seguida</h3><p>Evito a briga hoje, mas o incômodo continua ali.</p></div>
+    <p class="recomeca"><span>Na próxima vez, fica ainda mais difícil tocar no assunto.</span></p>
     </div>
+    <div class="quadro saida"><div class="arte"><img data-img="porta" data-grupo="tira" alt="" width="480" height="400"></div><h3>A pergunta que a terapia abre</h3><p>Do que o silêncio está me protegendo? De que outro jeito eu poderia falar?</p></div>
+  </div>
+  <div class="tira" data-tira="2" hidden>
+    <div class="volta"><i class="ponto" aria-hidden="true"></i>
+    <div class="quadro"><div class="arte"><img data-img="redes-1" data-grupo="tira" alt="" width="480" height="400"></div><h3>O que acontece</h3><p>Abro a rede social no fim do dia.</p></div>
+    <div class="quadro"><div class="arte"><img data-img="redes-2" data-grupo="tira" alt="" width="480" height="400"></div><h3>O que eu faço</h3><p>Comparo a minha vida com o que vejo ali.</p></div>
+    <div class="quadro"><div class="arte"><img data-img="redes-3" data-grupo="tira" alt="" width="480" height="400"></div><h3>O que vem em seguida</h3><p>Fico com a sensação de estar para trás e continuo rolando a tela.</p></div>
+    <p class="recomeca"><span>Quando a sensação aperta, abro o aplicativo de novo.</span></p>
+    </div>
+    <div class="quadro saida"><div class="arte"><img data-img="porta" data-grupo="tira" alt="" width="480" height="400"></div><h3>A pergunta que a terapia abre</h3><p>O que eu procuro quando abro o aplicativo? Onde mais eu poderia encontrar isso?</p></div>
   </div>
   <p class="nota">Os exemplos são inventados para explicar a ideia. Eles não servem como avaliação nem diagnóstico.</p>
 </section>
@@ -279,11 +110,11 @@ details p{padding:0 44px 22px 0;color:var(--suave)}
     <p>As sessões podem ser presenciais, em Umuarama, ou online, por vídeo.</p>
   </div>
   <dl class="publicos">
-    <div><dt>Adultos</dt><dd>Ansiedade, sobrecarga, autocobrança, decisões difíceis ou a vontade de se conhecer melhor.</dd></div>
-    <div><dt>Casais</dt><dd>Para conversar sobre o que se repete na relação. Não é preciso esperar uma crise para procurar.</dd></div>
-    <div><dt>Adolescentes</dt><dd>Um espaço próprio de escuta, com a participação da família combinada desde o início.</dd></div>
-    <div><dt>Crianças</dt><dd>Atendimento junto com os responsáveis, para entender o comportamento dentro da rotina da criança.</dd></div>
-    <div><dt>Idosos</dt><dd>Mudanças de rotina, perdas, relações familiares e projetos desta fase da vida.</dd></div>
+    <div><dt><img data-img="adulto" data-grupo="publico" alt="" width="360" height="260">Adultos</dt><dd>Ansiedade, sobrecarga, autocobrança, decisões difíceis ou a vontade de se conhecer melhor.</dd></div>
+    <div><dt><img data-img="casal" data-grupo="publico" alt="" width="360" height="260">Casais</dt><dd>Para conversar sobre o que se repete na relação. Não é preciso esperar uma crise para procurar.</dd></div>
+    <div><dt><img data-img="adolescente" data-grupo="publico" alt="" width="360" height="260">Adolescentes</dt><dd>Um espaço próprio de escuta, com a participação da família combinada desde o início.</dd></div>
+    <div><dt><img data-img="crianca" data-grupo="publico" alt="" width="360" height="260">Crianças</dt><dd>Atendimento junto com os responsáveis, para entender o comportamento dentro da rotina da criança.</dd></div>
+    <div><dt><img data-img="idoso" data-grupo="publico" alt="" width="360" height="260">Idosos</dt><dd>Mudanças de rotina, perdas, relações familiares e projetos desta fase da vida.</dd></div>
   </dl>
 </section>
 
@@ -293,12 +124,12 @@ details p{padding:0 44px 22px 0;color:var(--suave)}
     <p>São publicações curtas, para você conhecer meu jeito de pensar antes de marcar uma conversa.</p>
   </div>
   <ul class="temas">
-    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/DaiM2QhunDJ/" target="_blank" rel="noopener"><b>Terapia de casal</b><span>Cuidar da relação antes que ela chegue ao limite</span></a></li>
-    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/Da23iSwuck9/" target="_blank" rel="noopener"><b>Cansaço mental</b><span>Quando dormir bem não resolve o cansaço</span></a></li>
-    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/DYXvtRZu5pT/" target="_blank" rel="noopener"><b>Dependência emocional</b><span>Perder-se de si tentando não perder o outro</span></a></li>
-    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/DXus8tuuO-h/" target="_blank" rel="noopener"><b>Comparação nas redes</b><span>A sensação de estar ficando para trás</span></a></li>
-    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/DbLvR_zOb5k/" target="_blank" rel="noopener"><b>Sobrecarga</b><span>O peso que as outras pessoas não veem</span></a></li>
-    <li><a href="https://www.instagram.com/psi.brianfeitosa/p/DfaTB4ylRuh/" target="_blank" rel="noopener"><b>Identidade e mudança</b><span>O Navio de Teseu e a vontade de ser aceito</span></a></li>
+    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/DaiM2QhunDJ/" target="_blank" rel="noopener"><b>Terapia de casal</b><img data-img="t-casal" data-grupo="tema" alt="" width="300" height="330"><span>Cuidar da relação antes que ela chegue ao limite</span></a></li>
+    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/Da23iSwuck9/" target="_blank" rel="noopener"><b>Cansaço mental</b><img data-img="t-cansaco" data-grupo="tema" alt="" width="300" height="330"><span>Quando dormir bem não resolve o cansaço</span></a></li>
+    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/DYXvtRZu5pT/" target="_blank" rel="noopener"><b>Dependência emocional</b><img data-img="t-dependencia" data-grupo="tema" alt="" width="300" height="330"><span>Perder-se de si tentando não perder o outro</span></a></li>
+    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/DXus8tuuO-h/" target="_blank" rel="noopener"><b>Comparação nas redes</b><img data-img="t-comparacao" data-grupo="tema" alt="" width="300" height="330"><span>A sensação de estar ficando para trás</span></a></li>
+    <li><a href="https://www.instagram.com/psi.brianfeitosa/reel/DbLvR_zOb5k/" target="_blank" rel="noopener"><b>Sobrecarga</b><img data-img="t-sobrecarga" data-grupo="tema" alt="" width="300" height="330"><span>O peso que as outras pessoas não veem</span></a></li>
+    <li><a href="https://www.instagram.com/psi.brianfeitosa/p/DfaTB4ylRuh/" target="_blank" rel="noopener"><b>Identidade e mudança</b><img data-img="t-navio" data-grupo="tema" alt="" width="300" height="330"><span>O Navio de Teseu e a vontade de ser aceito</span></a></li>
   </ul>
 </section>
 
@@ -343,7 +174,7 @@ details p{padding:0 44px 22px 0;color:var(--suave)}
   </div>
 </section>
 
-<section class="faixa dourada" id="sobre">
+<section class="faixa dourada sobre-hq" id="sobre">
   <div class="sobre">
     <img id="foto" alt="Brian Feitosa, psicólogo" hidden>
     <div>
@@ -378,30 +209,11 @@ details p{padding:0 44px 22px 0;color:var(--suave)}
   <p><b>Precisa de ajuda agora?</b> Este site não oferece atendimento de urgência. Ligue <a href="tel:188">188</a> (CVV, gratuito, 24 horas) ou <a href="tel:192">192</a> (SAMU) em uma emergência.</p>
 </aside>
 
-<details class="politica" id="privacidade"><summary>Política de privacidade</summary>
-  <p>Este site é informativo. Ele não tem cadastro, não usa cookies próprios e não guarda o que você escolhe na página.</p>
-
-  <h2>Quando você monta uma mensagem</h2>
-  <p>As opções marcadas servem apenas para escrever um texto no seu navegador. Ao tocar no botão, o WhatsApp abre com esse texto, e nada é enviado até você confirmar. A partir daí, valem também as regras de privacidade do próprio WhatsApp.</p>
-
-  <h2>Quando você entra em contato</h2>
-  <p>Os dados que você enviar, como nome, telefone e horários, são usados para responder e organizar o atendimento. Evite contar detalhes íntimos por mensagem. Isso pode ficar para a sessão.</p>
-
-  <h2>Dados do atendimento</h2>
-  <p>As informações compartilhadas em sessão são protegidas pelo sigilo profissional, conforme o Código de Ética do Psicólogo, e tratadas de acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
-
-  <h2>Serviços de terceiros</h2>
-  <p>O site carrega as fontes do Google Fonts, que recebe o seu endereço IP para entregar os arquivos. Os links para Instagram, WhatsApp e Google Maps levam a serviços com políticas próprias.</p>
-
-  <h2>Seus direitos</h2>
-  <p>Você pode pedir para saber quais dados seus foram guardados, corrigi-los ou solicitar a exclusão, respeitados os prazos legais de guarda dos registros de atendimento. Basta escrever para <a href="https://wa.me/5544991171968">(44) 99117-1968</a>.</p>
-</details>
-
 </main>
 
 <footer class="rodape">
   <div class="fim">
-    <h2>Vamos conversar?</h2>
+    <div><p class="continua">Continua…</p><h2>Vamos conversar?</h2></div>
     <a class="botao claro" data-whats href="https://wa.me/5544991171968">Chamar no WhatsApp</a>
   </div>
   <div class="dados">
@@ -416,146 +228,13 @@ details p{padding:0 44px 22px 0;color:var(--suave)}
     <div>
       <p><a href="tel:+5544991171968">(44) 99117-1968</a><br><a href="https://www.instagram.com/psi.brianfeitosa/" target="_blank" rel="noopener">@psi.brianfeitosa</a></p>
     </div>
-    <div><p><a href="#privacidade" onclick="document.getElementById('privacidade').open=true">Política de privacidade</a></p></div>
+    <div><p><a href="privacidade.html">Política de privacidade</a></p></div>
   </div>
 </footer>
 
 <a class="flutua some" data-whats href="https://wa.me/5544991171968">Chamar no WhatsApp</a>
 
-<script>
-/*
-  DADOS DO BRIAN: este é o único arquivo que precisa ser editado no dia a dia.
-
-  Como usar: escreva entre as aspas e salve. O que ficar vazio ("") simplesmente
-  não aparece no site, então dá para publicar agora e completar depois.
-*/
-const DADOS = {
-  // Só números: 55 + DDD + número
-  whatsapp: "5544991171968",
-
-  // O Código de Ética pede o nome completo, igual ao do registro no CRP.
-  nomeCompleto: "",
-
-  // Coloque a foto na pasta "img" e escreva aqui, por exemplo: "img/brian.jpg"
-  foto: "",
-
-  // Exemplo: "Rua Tal, 123, sala 4, Centro, Umuarama - PR"
-  endereco: "",
-
-  // Exemplo: "Segunda a sexta, das 8h às 19h"
-  horario: "",
-
-  // Só títulos que ele realmente tem. Exemplo:
-  // formacao: ["Graduação em Psicologia, Universidade X (2023)", "Pós-graduação em Y (em andamento)"]
-  formacao: [],
-};
-{
-  const pega = (id) => document.getElementById(id);
-  const linkWhats = (texto) =>
-    `https://wa.me/${DADOS.whatsapp}?text=${encodeURIComponent(texto)}`;
-
-  // Todos os botões de WhatsApp
-  for (const a of document.querySelectorAll("[data-whats]")) {
-    a.href = linkWhats("Olá, Brian! Vi seu site e gostaria de saber sobre atendimento.");
-    a.target = "_blank";
-    a.rel = "noopener";
-  }
-
-  // Dados opcionais: só aparecem quando preenchidos em dados.js
-  if (DADOS.nomeCompleto) {
-    document.querySelector("[data-nome]").textContent = DADOS.nomeCompleto;
-    document.querySelector("[data-nome-rodape]").textContent = `${DADOS.nomeCompleto}. `;
-  }
-  if (DADOS.foto) {
-    pega("foto").src = DADOS.foto;
-    pega("foto").hidden = false;
-  }
-  if (DADOS.endereco) {
-    const mapa = document.createElement("a");
-    mapa.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(DADOS.endereco)}`;
-    mapa.target = "_blank";
-    mapa.rel = "noopener";
-    mapa.textContent = DADOS.endereco;
-    pega("endereco").replaceChildren(mapa);
-  }
-  if (DADOS.horario) {
-    pega("horario").textContent = DADOS.horario;
-    pega("horario").hidden = false;
-  }
-  if (DADOS.formacao.length) {
-    pega("formacao").replaceChildren(
-      ...DADOS.formacao.map((texto) => {
-        const li = document.createElement("li");
-        li.textContent = texto;
-        return li;
-      })
-    );
-    pega("formacao").hidden = false;
-  }
-
-  // Exemplos de padrões
-  const EXEMPLOS = [
-    {
-      antes: "Preciso entregar um trabalho difícil.",
-      faco: "Pego o celular e deixo para depois.",
-      depois: "Sinto alívio na hora. À noite, a cobrança volta maior.",
-      recomeca: "Amanhã, a mesma tarefa parece ainda mais difícil.",
-      pergunta: "O que torna essa tarefa tão difícil de começar? Qual seria um primeiro passo possível?",
-    },
-    {
-      antes: "Algo me incomodou no relacionamento.",
-      faco: "Digo que está tudo bem e me calo.",
-      depois: "Evito a briga hoje, mas o incômodo continua ali.",
-      recomeca: "Na próxima vez, fica ainda mais difícil tocar no assunto.",
-      pergunta: "Do que o silêncio está me protegendo? De que outro jeito eu poderia falar?",
-    },
-    {
-      antes: "Abro a rede social no fim do dia.",
-      faco: "Comparo a minha vida com o que vejo ali.",
-      depois: "Fico com a sensação de estar para trás e continuo rolando a tela.",
-      recomeca: "Quando a sensação aperta, abro o aplicativo de novo.",
-      pergunta: "O que eu procuro quando abro o aplicativo? Onde mais eu poderia encontrar isso?",
-    },
-  ];
-  const botoes = document.querySelectorAll("[data-ex]");
-  for (const botao of botoes) {
-    botao.addEventListener("click", () => {
-      for (const b of botoes) b.setAttribute("aria-pressed", String(b === botao));
-      const ex = EXEMPLOS[Number(botao.dataset.ex)];
-      pega("ex-antes").textContent = ex.antes;
-      pega("ex-faco").textContent = ex.faco;
-      pega("ex-depois").textContent = ex.depois;
-      pega("ex-pergunta").textContent = ex.pergunta;
-      document.querySelector(".recomeca").textContent = ex.recomeca;
-    });
-  }
-
-  // Montador de mensagem
-  const form = pega("form-mensagem");
-  const montar = () => {
-    const { quem, formato, periodo } = Object.fromEntries(new FormData(form));
-    const partes = [`O atendimento é ${quem}`];
-    if (formato) partes.push(formato);
-    if (periodo) partes.push(`de preferência ${periodo}`);
-    const texto = `Olá, Brian! Vi seu site e gostaria de saber sobre horários. ${partes.join(", ")}.`;
-    pega("previa").textContent = texto;
-    pega("enviar").href = linkWhats(texto);
-  };
-  form.addEventListener("change", montar);
-  form.addEventListener("submit", (e) => e.preventDefault());
-  montar();
-
-  // Botão fixo do celular: some quando já existe outro botão de WhatsApp na tela
-  const fixo = document.querySelector(".flutua");
-  const visiveis = new Set();
-  const observador = new IntersectionObserver((itens) => {
-    for (const i of itens) visiveis[i.isIntersecting ? "add" : "delete"](i.target);
-    fixo.classList.toggle("some", visiveis.size > 0);
-  });
-  for (const el of [document.querySelector(".capa"), form, document.querySelector(".rodape")]) {
-    observador.observe(el);
-  }
-}
-</script>
+<script src="dados.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

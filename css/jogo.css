@@ -1,0 +1,39 @@
+/* Jogo: pixel art com janelas de RPG */
+:root{color-scheme:dark;--branco:#10172b;--sup:#1a2745;--tinta:#fbf6e6;--suave:#bfd2df;--mata:#f4c45f;--h1:#f6e7b4;--btn:#f4c45f;--btn2:#ffffff;--btn-t:#10172b;--sel:#f4c45f;--sel-t:#10172b;--folha:#1a2745;--ipe:#f4c45f;--luz:#f4c45f;--linha:#3f6b94;--escura:#1f3b33;--esc1:#cfe3cf;--esc2:#eef5e4;--escl:#3f6b94;--saida:#2f5d3a;--saida-t:#fff;--trilho:#e58a3f;--passo:#3f6b94;--num:#10172b;--rodape:#0a0f1e;--dour:#28406b;--dour-t:#fbf6e6;--ceu:#1a2745;--corpo:VT323,"Courier New",monospace;--tit:"Jersey 15","Courier New",monospace;--marca:var(--tit);--marca-p:400;--raio:0px;--qb:4px solid #fbf6e6;--qr:0px}
+body{font-size:23px;line-height:1.25}
+p,dd,summary,legend,label,.botao,.link,.exemplos button,.topo nav a,.flutua,.temas span,fieldset span,.sobre p,.sobre ul,.intro p,.duas>div>p,.quadro p,.recomeca span,.saida p,.capa-texto p,.publicos dd,.previa{font-size:23px!important;line-height:1.25!important}
+.nota,.crp{font-size:19px!important}
+h1{font-size:clamp(42px,4.8vw,66px);font-weight:400;letter-spacing:0;line-height:.98}
+h2{font-size:clamp(38px,4.8vw,58px);font-weight:400;letter-spacing:0;line-height:1}
+h3{font-size:29px;font-weight:400;line-height:1.05}
+.mensagem>h3{font-size:34px}
+.nome{font-size:30px}
+.publicos dt,.publicos div:nth-child(-n+2) dt{font:400 34px/1.05 var(--tit);letter-spacing:0}
+.cena img,.arte img,.publicos img,.temas img{image-rendering:pixelated}
+.botao,.flutua,.exemplos button,fieldset span,.previa,.passos li::before{border-radius:0}
+.capa-texto{background:#1a2745f2;border:4px solid #fbf6e6;outline:4px solid #10172b;max-width:590px;margin-top:clamp(24px,5vh,54px);padding:26px 30px 24px}
+.acoes .link{text-decoration:none}
+.acoes .link::before{content:"▶ ";color:#f4c45f}
+.acoes .link:hover{color:#f4c45f}
+.quadro,.temas a,.mensagem{outline:4px solid #10172b}
+.quadro h3{color:#f4c45f;font-size:27px}
+.arte .fala{border:4px solid #10172b;border-radius:0;font-size:21px}
+#atendimentos{background:#1f3b33 conic-gradient(#24443a 25%,transparent 0 50%,#24443a 0 75%,transparent 0) 0 0/48px 48px}
+.publicos img{display:block;width:100%;height:auto;aspect-ratio:36/22;object-fit:cover;border:4px solid #fbf6e6;outline:4px solid #10172b;margin-bottom:18px}
+.publicos div:nth-child(-n+2) img{aspect-ratio:36/17}
+.temas{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.temas a{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 16px;border:4px solid #fbf6e6;background:#10172b;padding:12px}
+.temas a:hover{background:#28406b}
+.temas img{display:block;grid-column:1;grid-row:1/3;width:104px;height:114px;object-fit:cover}
+.temas b{grid-column:2;grid-row:1;align-self:end;font:400 28px/1 var(--tit);color:#f4c45f}
+.temas span{grid-column:2;grid-row:2;font-size:20px!important;line-height:1.15!important}
+.mensagem{border:4px solid #fbf6e6;border-radius:0;outline-offset:0}
+.previa{background:#10172b;border:4px solid #7fb0b8}
+.previa::after{content:"▼";margin-left:8px;color:#f4c45f;animation:pisca 1s steps(2) infinite}
+@keyframes pisca{50%{opacity:0}}
+.passos li::before{background:#f4c45f}
+.sobre-hq{background:#28406b conic-gradient(#2d4875 25%,transparent 0 50%,#2d4875 0 75%,transparent 0) 0 0/48px 48px}
+.sobre img{border-radius:0;border:4px solid #fbf6e6}
+@media(max-width:1020px){.temas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.temas{grid-template-columns:minmax(0,1fr);gap:18px}.capa-texto{margin:16px;padding:18px 18px 16px;z-index:1}.cena{margin-top:-60px;height:min(100vw,54svh)}.cena img{object-position:50% 100%}}
+@media(max-width:360px){.temas a{grid-template-columns:72px minmax(0,1fr)}.temas img{width:72px;height:80px}.temas b{font-size:25px}}
